@@ -1,0 +1,21 @@
+{
+    "version": "0.34.0-preview",
+    "description": "Command-line interface for jMolecules - DDD and architecture building blocks",
+    "homepage": "https://github.com/xmolecules/jmolecules-integrations",
+    "license": "Apache-2.0",
+    "url": "https://github.com/xmolecules/jmolecules-integrations/releases/download/v0.34.0-preview/jm-0.34.0-preview-windows-x86_64.zip",
+    "hash": "sha256:148d744a5fa21e4d23defc5fd44dbfb9b11d1bdd20202292c699e74a8af4df0a",
+    "extract_dir": "jm.exe",
+    "env_add_path": "bin",
+    "checkver": {
+        "url": "https://github.com/xmolecules/jmolecules-integrations/releases/latest",
+        "re": "v([\\d.]+).zip"
+    },
+    "autoupdate": {
+        "url": "https://github.com/xmolecules/jmolecules-integrations/releases/download/v$version/jm-$version-windows-x86_64.zip",
+        "extract_dir": "jm-$version-windows-x86_64",
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
